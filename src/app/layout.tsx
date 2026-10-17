@@ -14,8 +14,10 @@ const syne = Syne({
 });
 
 export const metadata: Metadata = {
-  title: "Velkan | Portfolio",
-  description: "Fullstack & Blockchain Developer Portfolio of Velkan",
+  metadataBase: new URL("https://velkan.xyz"),
+  title: "Oluwadamilare Osinaya | Full-Stack Software Engineer",
+  description: "Full-stack software engineer building web applications, backend services, and payment-integrated products. Explore professional experience and independent projects.",
+  alternates: { canonical: "/" },
 };
 
 import { Navbar } from "@/components";
@@ -30,6 +32,7 @@ export default function RootLayout({
       <body
         className={`${protestStrike.variable} ${syne.variable} antialiased`}
       >
+        <a href="#main-content" className="skip-link">Skip to content</a>
         <Navbar />
         {children}
       </body>
