@@ -99,6 +99,23 @@ export const projects = [
     "status": "Arc Testnet prototype"
   },
   {
+    "name": "Nad.fun MCP Server",
+    "kind": "AI Agent Tooling",
+    "stack": [
+      "TypeScript",
+      "Model Context Protocol",
+      "Next.js",
+      "viem"
+    ],
+    "bullets": [
+      "Built an MCP server that gives AI assistants 21 typed tools for token data and testnet trading, over stdio and SSE transports.",
+      "Kept signing keys out of model context by holding them server-side and exposing only read-only tools over HTTP."
+    ],
+    "github": "https://github.com/velkang/nadcp_dot_fun",
+    "description": "A Model Context Protocol server that lets AI assistants look up token data and, with a local wallet, trade on testnet.",
+    "focus": "AI tooling & key security"
+  },
+  {
     "name": "Waffles",
     "kind": "Trading & Rewards Application",
     "stack": [
@@ -152,6 +169,22 @@ export const projects = [
     "description": "Consumer payment campaigns with eligibility, reserved claims, wallet provisioning, and payout reconciliation.",
     "focus": "Consumer payments & data consistency",
     "url": "https://ego.velkan.xyz"
+  },
+  {
+    "name": "Renly",
+    "kind": "Developer CLI",
+    "stack": [
+      "TypeScript",
+      "Node.js",
+      "Docker"
+    ],
+    "bullets": [
+      "Built a CLI that scaffolds Next.js and NestJS projects, generates their Dockerfiles, and deploys them through Git remotes."
+    ],
+    "github": "https://github.com/velkang/renly",
+    "url": "https://renly.velkan.xyz",
+    "description": "A command-line tool that takes a project from scaffold to deployment on Locus.",
+    "focus": "Developer tooling"
   }
 ];
 
@@ -198,7 +231,8 @@ export const skillCategories = [
       "Paystack",
       "Webhooks",
       "WebSockets",
-      "Smart contracts"
+      "Smart contracts",
+      "Model Context Protocol (MCP)"
     ]
   }
 ];

@@ -13,7 +13,7 @@ export function Projects() {
     <>
       <div className="grid grid-cols-1 gap-x-10 gap-y-14 lg:grid-cols-2">
         {projects.map((project, index) => (
-          <article key={project.name} className={index === 4 ? "lg:col-span-2" : ""}>
+          <article key={project.name} className={projects.length % 2 === 1 && index === projects.length - 1 ? "lg:col-span-2" : ""}>
             {project.image && (
               <div className={`project-media mb-7 ${project.name === "Verity" ? "bg-black" : "bg-[#182134]"}`}>
                 <Image src={project.image} alt={project.imageAlt} fill sizes="(min-width: 1024px) 45vw, 100vw" className={project.name === "Ordiva" ? "object-cover" : "object-contain"} />

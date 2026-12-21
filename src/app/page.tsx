@@ -162,7 +162,7 @@ function PageContent() {
       >
         <h2 className="section-heading">Projects</h2>
         <p className="section-intro">
-          Independently built applications exploring product workflows,
+          Applications and developer tools exploring product workflows,
           financial systems, and full-stack architecture.
         </p>
         <Projects />
