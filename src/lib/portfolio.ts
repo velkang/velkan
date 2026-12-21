@@ -64,7 +64,7 @@ export const projects = [
       "Solidity"
     ],
     "bullets": [
-      "Independently developed a full-stack application spanning market APIs, user interfaces, administrative workflows, and smart contracts.",
+      "Lead contributor on a three-person project, building a full-stack application spanning market APIs, user interfaces, administrative workflows, and smart contracts.",
       "Implemented prediction-ticket submission, PvP matchmaking, scoring and progression, and scheduled market locking and resolution.",
       "Built collateral-backed outcome-token, liquidity, dispute, and redemption contract functionality."
     ],
