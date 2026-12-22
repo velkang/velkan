@@ -44,3 +44,6 @@ works
 
 # cloudflare
 .wrangler
+
+# job application files, kept local
+/resume/
