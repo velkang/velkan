@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Every page is static, so the build is plain files that any host can serve
+  output: "export",
+  images: { unoptimized: true },
   reactCompiler: true,
 };
 

@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "velkan",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "velkan.xyz/*", "zone_name": "velkan.xyz" },
+    { "pattern": "www.velkan.xyz/*", "zone_name": "velkan.xyz" }
+  ],
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
